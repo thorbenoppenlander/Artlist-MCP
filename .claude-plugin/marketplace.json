@@ -1,0 +1,20 @@
+{
+  "name": "artlist-mcp",
+  "owner": {
+    "name": "thorbenoppenlander"
+  },
+  "metadata": {
+    "description": "Marketplace that connects Claude to the Artlist MCP server.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "artlist",
+      "source": "./plugins/artlist",
+      "description": "Connects Claude to the Artlist MCP server (https://mcp.artlist.io/mcp).",
+      "version": "1.0.0",
+      "category": "media",
+      "keywords": ["artlist", "mcp", "music", "footage", "sfx", "stock media"]
+    }
+  ]
+}

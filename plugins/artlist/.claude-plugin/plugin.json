@@ -1,0 +1,10 @@
+{
+  "name": "artlist",
+  "version": "1.0.0",
+  "description": "Connects Claude to the Artlist MCP server (https://mcp.artlist.io/mcp).",
+  "author": {
+    "name": "thorbenoppenlander"
+  },
+  "homepage": "https://artlist.io",
+  "keywords": ["artlist", "mcp"]
+}
